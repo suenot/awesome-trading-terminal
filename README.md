@@ -119,7 +119,7 @@ Broker and independent platforms for stocks, options, futures and forex.
 - [TokenBot](https://www.tokenbot.com/) - Syncs crypto trades across 12+ exchanges from one CLI.
 - [Endotech](https://endotech.io/) - AI-driven algorithmic crypto strategies that run on your own exchange accounts.
 - [AlgoPro](https://algopro.ai/) - AI trading desk that builds strategies and executes them on MetaTrader 5.
-- [Freqtrade](https://www.freqtrade.io/) - Open-source Python crypto bot with backtesting, machine learning and a web UI.
+- [Freqtrade](https://www.freqtrade.io/en/stable/) - Open-source Python crypto bot with backtesting, machine learning and a web UI.
 - [Hummingbot](https://hummingbot.org/) - Open-source framework for market-making and high-frequency crypto bots.
 - [OctoBot](https://www.octobot.cloud/) - Open-source crypto bot for AI, grid, DCA and TradingView strategies on 15+ exchanges.
 
