@@ -135,6 +135,7 @@ Broker and independent platforms for stocks, options, futures and forex.
 - [AmiBroker](https://www.amibroker.com/) - Charting, scanning and portfolio backtesting with walk-forward testing and Monte Carlo simulation.
 - [Hudson & Thames](https://hudsonthames.org/) - Quantitative finance research, courses and Python libraries.
 - [AlgoTraders](https://www.algotraders.ai/) - Quant stack for hedge funds and family offices with execution, risk, reconciliation, backtesting and an AI strategy lab.
+- [QuantDinger](https://github.com/OpenByteInc/QuantDinger) - Self-hosted platform for backtesting Python strategies and running them in paper or live trading across crypto exchanges and traditional brokers.
 
 ## No-Code Strategy Builders
 
