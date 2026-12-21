@@ -25,6 +25,7 @@ jobs:
             --accept 200,206,403,429,503
             --exclude 'tbank\.ru'
             --exclude 'moex\.com'
+            --exclude 'qscalp\.ru'
             README.md
           fail: false
       - name: Open an issue for broken links
