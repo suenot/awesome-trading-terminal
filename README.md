@@ -76,6 +76,7 @@ Terminals for trading tokens and perpetuals on decentralized exchanges.
 - [Genius](https://www.tradegenius.com/) - Non-custodial multichain terminal for swaps, on-chain trading and Hyperliquid perpetuals.
 - [Defined](https://www.defined.fi/) - Terminal for spot tokens, perpetuals and prediction markets across Solana, Ethereum, Base, BNB Chain and other networks.
 - [Hyperdash](https://hyperdash.com/) - Trading and research terminal for Hyperliquid markets in crypto, equities, commodities and FX, with top-trader tracking.
+- [HyperPodium](https://hyperpodium.xyz/) - Non-custodial trading terminal and trader analytics for Hyperliquid, with a risk-ranked leaderboard and copy trading.
 - [DEXTools](https://www.dextools.io/) - Real-time DEX charts, pair explorer and token data.
 - [DEX Screener](https://dexscreener.com/) - Real-time DEX charts and a token screener across many chains.
 - [Birdeye](https://birdeye.so/) - On-chain market data terminal and API for Solana and other chains.
