@@ -174,6 +174,7 @@ Broker and independent platforms for stocks, options, futures and forex.
 - [Massive](https://massive.com/) - Real-time and historical stock market data over REST and WebSocket, formerly Polygon.io.
 - [Algoseek](https://www.algoseek.com/) - Real-time and historical data for US equities, options and futures.
 - [Alpaca Market Data](https://docs.alpaca.markets/us/docs/about-market-data-api) - Stock and crypto market data API from the Alpaca broker.
+- [Equibles](https://equibles.com/) - Stock prices, option chains, financial statements, SEC filings and institutional ownership over a REST API and an MCP server.
 - [Tardis.dev](https://tardis.dev/) - Tick-level historical crypto data with order book updates, trades, funding, liquidations and options chains.
 - [Kaiko](https://www.kaiko.com/) - Institutional crypto market data, analytics and indices.
 - [CoinAPI](https://www.coinapi.io/) - Real-time and historical crypto market data from 400+ exchanges.
