@@ -79,6 +79,7 @@ Terminals for trading tokens and perpetuals on decentralized exchanges.
 - [DEXTools](https://www.dextools.io/) - Real-time DEX charts, pair explorer and token data.
 - [DEX Screener](https://dexscreener.com/) - Real-time DEX charts and a token screener across many chains.
 - [Birdeye](https://birdeye.so/) - On-chain market data terminal and API for Solana and other chains.
+- [LASIIMOV](https://lasiimov.com/) - Terminal for shorting or going long on memecoins that trade only on DEXs, with leverage and USDC settlement, plus a rug-risk check for each coin.
 
 ## Multi-Asset Platforms
 
