@@ -160,6 +160,7 @@ Broker and independent platforms for stocks, options, futures and forex.
 - [Coinalyze](https://coinalyze.net/) - Crypto futures data with open interest, funding rates and liquidations.
 - [Laevitas](https://www.laevitas.ch/) - Crypto derivatives and options analytics across 15+ exchanges.
 - [TraderMake.Money](https://tradermake.money/) - Trading journal that imports trades and calculates net PnL after fees and funding.
+- [Sidechair Pine Editor](https://sidechair.trading/pine?ref=gh-lists) - Browser editor and strategy tester for Pine Script.
 
 ## Institutional Platforms
 
