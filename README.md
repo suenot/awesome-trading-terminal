@@ -180,6 +180,7 @@ Broker and independent platforms for stocks, options, futures and forex.
 - [OpenBB](https://openbb.co/) - Open-source data platform for analysts, quants and AI agents.
 - [MOEX AlgoPack](https://www.moex.com/ru/algopack) - Historical and real-time Moscow Exchange data with derived metrics for algorithmic traders.
 - [ALOR OpenAPI](https://alor.dev/) - REST and WebSocket API of ALOR Broker for Moscow Exchange trading and market data.
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/) - Free live crypto news wire ranked by market impact, with search, topic pages, daily AI digest, trading Signals, and a keyless MCP server.
 
 ## Coin Listings
 
