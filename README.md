@@ -115,6 +115,7 @@ Broker and independent platforms for stocks, options, futures and forex.
 - [Cryptorg](https://cryptorg.net/) - Crypto bots, signals and TradingView integration for Bybit and Binance.
 - [Gunbot](https://www.gunbot.com/) - Self-hosted crypto bot for spot, futures and DeFi markets with built-in strategies or custom JavaScript.
 - [Alertatron](https://alertatron.com/) - Executes TradingView alerts on crypto exchanges.
+- [Nyria](https://nyria.io/) - Turns TradingView, Discord, Telegram, TrendSpider, webhook and AI agent alerts into orders at the user's own broker or exchange.
 - [Foxtrade](https://foxtrade.pro/) - Crypto bots with grid, DCA and TradingView signals, plus an AI agent that builds and launches strategies over MCP.
 - [TokenBot](https://www.tokenbot.com/) - Syncs crypto trades across 12+ exchanges from one CLI.
 - [Endotech](https://endotech.io/) - AI-driven algorithmic crypto strategies that run on your own exchange accounts.
