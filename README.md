@@ -193,6 +193,7 @@ Broker and independent platforms for stocks, options, futures and forex.
 - [Axon Trade](https://axon.trade/) - Crypto FIX API, OMS and EMS for 30+ exchanges through one FIX 4.4 session.
 - [QuickFIX](https://github.com/quickfix/quickfix) - Open-source FIX engine in C++.
 - [OnixS](https://www.onixs.biz/) - FIX engines, market data handlers and direct market access SDKs.
+- [NoctHost Exchange Latency](https://nocthost.com/exchange-latency) - Compares public crypto exchange API round-trip times by city and provides a downloadable CSV.
 
 ## Building Blocks
 
