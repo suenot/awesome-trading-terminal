@@ -180,6 +180,7 @@ Broker and independent platforms for stocks, options, futures and forex.
 - [OpenBB](https://openbb.co/) - Open-source data platform for analysts, quants and AI agents.
 - [MOEX AlgoPack](https://www.moex.com/ru/algopack) - Historical and real-time Moscow Exchange data with derived metrics for algorithmic traders.
 - [ALOR OpenAPI](https://alor.dev/) - REST and WebSocket API of ALOR Broker for Moscow Exchange trading and market data.
+- [AI K-Stock Data](https://aikstockdata.com/en) - Korean stock data API and remote MCP server with T+1 settled prices, DART filing receipt times and earnings for KOSPI, KOSDAQ and KONEX stocks.
 
 ## Coin Listings
 
