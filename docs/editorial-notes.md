@@ -63,3 +63,7 @@ Added: Profitmaker, CCXT Terminal and other current terminals, order-flow tools,
 - Removed BullX: trading was disabled in June 2026, and the listed address was not the official domain.
 - 3Commas is listed again next to QuantPilot: its site is live and no longer redirects, so it was not a rename.
 - Added Awesome Trading Bots and Awesome Copy Trading to the related lists.
+- Added from proposals: HyperPodium, Sidechair Pine Editor, Equibles, AI K-Stock Data, Moon Catcher Wire and Nyria.
+- HyperPodium: the entry says that single trades are copied after a confirmation, because its site calls automatic copying a private pilot.
+- Left out LASIIMOV: its terms say that orders are not sent to an exchange, that the service is the counterparty and that it holds the deposits, and they name no company.
+- Left out the exchange latency page of NoctHost: it is reference data, not a terminal or a connection. The open data is listed in Awesome Trading Bots.
