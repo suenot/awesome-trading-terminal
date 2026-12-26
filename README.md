@@ -71,7 +71,6 @@ Terminals for trading tokens and perpetuals on decentralized exchanges.
 - [Axiom](https://axiom.trade/) - On-chain terminal for Solana tokens and perpetuals with wallet tracking.
 - [GMGN](https://gmgn.ai/) - Multichain memecoin terminal with smart-money tracking and copy trading.
 - [Photon](https://photon-sol.tinyastro.io/) - Fast DEX trading terminal for Solana.
-- [BullX](https://bull-x.io/) - DEX trading terminal for Solana and Ethereum-based chains.
 - [Terminal](https://trade.padre.gg/) - Multichain memecoin terminal with wallet tracking, formerly Padre.
 - [Genius](https://www.tradegenius.com/) - Non-custodial multichain terminal for swaps, on-chain trading and Hyperliquid perpetuals.
 - [Defined](https://www.defined.fi/) - Terminal for spot tokens, perpetuals and prediction markets across Solana, Ethereum, Base, BNB Chain and other networks.
@@ -108,13 +107,15 @@ Broker and independent platforms for stocks, options, futures and forex.
 
 ## Trading Bots and Automation
 
-- [QuantPilot](https://quantpilot.com/) - AI platform from 3Commas that turns plain-language prompts into tested strategies and runs them live. The 3Commas site now redirects here.
+- [QuantPilot](https://quantpilot.com/) - AI platform from 3Commas that turns plain-language prompts into tested strategies and runs them live.
+- [3Commas](https://3commas.io/) - Crypto bots for several exchanges from one dashboard, with backtesting.
 - [Cryptohopper](https://www.cryptohopper.com/) - Cloud crypto bots with a strategy designer, a marketplace and copy trading.
 - [WunderTrading](https://wundertrading.com/) - Crypto bots, TradingView signal automation and copy trading.
 - [Veles](https://veles.finance/) - Platform for building and running crypto trading bots.
 - [Cryptorg](https://cryptorg.net/) - Crypto bots, signals and TradingView integration for Bybit and Binance.
 - [Gunbot](https://www.gunbot.com/) - Self-hosted crypto bot for spot, futures and DeFi markets with built-in strategies or custom JavaScript.
 - [Alertatron](https://alertatron.com/) - Executes TradingView alerts on crypto exchanges.
+- [Nyria](https://nyria.io/) - Turns TradingView, Discord, Telegram, TrendSpider, webhook and AI agent alerts into orders at the user's own broker or exchange.
 - [Foxtrade](https://foxtrade.pro/) - Crypto bots with grid, DCA and TradingView signals, plus an AI agent that builds and launches strategies over MCP.
 - [TokenBot](https://www.tokenbot.com/) - Syncs crypto trades across 12+ exchanges from one CLI.
 - [Endotech](https://endotech.io/) - AI-driven algorithmic crypto strategies that run on your own exchange accounts.
@@ -175,12 +176,14 @@ Broker and independent platforms for stocks, options, futures and forex.
 - [Massive](https://massive.com/) - Real-time and historical stock market data over REST and WebSocket, formerly Polygon.io.
 - [Algoseek](https://www.algoseek.com/) - Real-time and historical data for US equities, options and futures.
 - [Alpaca Market Data](https://docs.alpaca.markets/us/docs/about-market-data-api) - Stock and crypto market data API from the Alpaca broker.
+- [Equibles](https://equibles.com/) - Stock prices, option chains, financial statements, SEC filings and institutional ownership over a REST API and an MCP server.
 - [Tardis.dev](https://tardis.dev/) - Tick-level historical crypto data with order book updates, trades, funding, liquidations and options chains.
 - [Kaiko](https://www.kaiko.com/) - Institutional crypto market data, analytics and indices.
 - [CoinAPI](https://www.coinapi.io/) - Real-time and historical crypto market data from 400+ exchanges.
 - [OpenBB](https://openbb.co/) - Open-source data platform for analysts, quants and AI agents.
 - [MOEX AlgoPack](https://www.moex.com/ru/algopack) - Historical and real-time Moscow Exchange data with derived metrics for algorithmic traders.
 - [ALOR OpenAPI](https://alor.dev/) - REST and WebSocket API of ALOR Broker for Moscow Exchange trading and market data.
+- [AI K-Stock Data](https://aikstockdata.com/en) - Korean stock data API and remote MCP server with T+1 settled prices, DART filing receipt times and earnings for KOSPI, KOSDAQ and KONEX stocks.
 
 ## Coin Listings
 
@@ -210,6 +213,8 @@ Libraries for building your own terminal.
 
 ## Related Lists
 
+- [Awesome Trading Bots](https://github.com/suenot/awesome-trading-bots) - Trading bots for crypto, stocks, options and prediction markets.
+- [Awesome Copy Trading](https://github.com/suenot/awesome-copy-trading) - Copy trading platforms, trade copiers and trader analytics.
 - [Awesome Quant](https://github.com/wilsonfreitas/awesome-quant) - Libraries, packages and resources for quantitative finance.
 - [Awesome Systematic Trading](https://github.com/wangzhe3224/awesome-systematic-trading) - Libraries and resources for systematic trading across asset classes.
 

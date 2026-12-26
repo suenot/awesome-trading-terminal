@@ -57,3 +57,9 @@ Removed:
 Renamed: 3Commas to QuantPilot, Tiger.Trade to Tiger.com, Polygon.io to Massive, Tinkoff to T-Bank, Padre to Terminal, OctoBot moved to octobot.cloud, CScalp links its English site.
 
 Added: Profitmaker, CCXT Terminal and other current terminals, order-flow tools, on-chain terminals, data sources and building blocks.
+
+### 2026-12-27
+
+- Removed BullX: trading was disabled in June 2026, and the listed address was not the official domain.
+- 3Commas is listed again next to QuantPilot: its site is live and no longer redirects, so it was not a rename.
+- Added Awesome Trading Bots and Awesome Copy Trading to the related lists.
