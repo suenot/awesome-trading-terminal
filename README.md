@@ -71,7 +71,6 @@ Terminals for trading tokens and perpetuals on decentralized exchanges.
 - [Axiom](https://axiom.trade/) - On-chain terminal for Solana tokens and perpetuals with wallet tracking.
 - [GMGN](https://gmgn.ai/) - Multichain memecoin terminal with smart-money tracking and copy trading.
 - [Photon](https://photon-sol.tinyastro.io/) - Fast DEX trading terminal for Solana.
-- [BullX](https://bull-x.io/) - DEX trading terminal for Solana and Ethereum-based chains.
 - [Terminal](https://trade.padre.gg/) - Multichain memecoin terminal with wallet tracking, formerly Padre.
 - [Genius](https://www.tradegenius.com/) - Non-custodial multichain terminal for swaps, on-chain trading and Hyperliquid perpetuals.
 - [Defined](https://www.defined.fi/) - Terminal for spot tokens, perpetuals and prediction markets across Solana, Ethereum, Base, BNB Chain and other networks.
@@ -108,7 +107,8 @@ Broker and independent platforms for stocks, options, futures and forex.
 
 ## Trading Bots and Automation
 
-- [QuantPilot](https://quantpilot.com/) - AI platform from 3Commas that turns plain-language prompts into tested strategies and runs them live. The 3Commas site now redirects here.
+- [QuantPilot](https://quantpilot.com/) - AI platform from 3Commas that turns plain-language prompts into tested strategies and runs them live.
+- [3Commas](https://3commas.io/) - Crypto bots for several exchanges from one dashboard, with backtesting.
 - [Cryptohopper](https://www.cryptohopper.com/) - Cloud crypto bots with a strategy designer, a marketplace and copy trading.
 - [WunderTrading](https://wundertrading.com/) - Crypto bots, TradingView signal automation and copy trading.
 - [Veles](https://veles.finance/) - Platform for building and running crypto trading bots.
@@ -209,6 +209,8 @@ Libraries for building your own terminal.
 
 ## Related Lists
 
+- [Awesome Trading Bots](https://github.com/suenot/awesome-trading-bots) - Trading bots for crypto, stocks, options and prediction markets.
+- [Awesome Copy Trading](https://github.com/suenot/awesome-copy-trading) - Copy trading platforms, trade copiers and trader analytics.
 - [Awesome Quant](https://github.com/wilsonfreitas/awesome-quant) - Libraries, packages and resources for quantitative finance.
 - [Awesome Systematic Trading](https://github.com/wangzhe3224/awesome-systematic-trading) - Libraries and resources for systematic trading across asset classes.
 
