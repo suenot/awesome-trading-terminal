@@ -63,6 +63,7 @@ DOM ladders, footprint charts and order book heatmaps for fast manual trading.
 - [Deepcharts](https://deepcharts.com/) - Order-flow software for futures with footprint charts and a heatmap DOM.
 - [Sierra Chart](https://www.sierrachart.com/) - Fast professional platform for futures with DOM, number bars and automated trading.
 - [Jigsaw Trading](https://www.jigsawtrading.com/) - Order-flow and DOM tools for futures traders.
+- [DepthPrime](https://depthprime.trade/) - Browser order book liquidity heatmap with liquidation clusters, funding, open interest and Deribit options gamma.
 
 ## On-Chain Terminals
 
