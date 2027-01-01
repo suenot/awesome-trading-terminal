@@ -77,7 +77,7 @@ Terminals for trading tokens and perpetuals on decentralized exchanges.
 - [Defined](https://www.defined.fi/) - Terminal for spot tokens, perpetuals and prediction markets across Solana, Ethereum, Base, BNB Chain and other networks.
 - [Hyperdash](https://hyperdash.com/) - Trading and research terminal for Hyperliquid markets in crypto, equities, commodities and FX, with top-trader tracking.
 - [HyperPodium](https://hyperpodium.xyz/) - Non-custodial Hyperliquid terminal with order-flow charts, a risk-ranked trader leaderboard and copying of single trades that you confirm.
-- [PNL Terminal](https://pnl.so/) - Browser terminal for Hyperliquid perpetuals and Solana tokens whose charts mark where publicly named traders bought and sold.
+- [PNL Terminal](https://terminal.pnl.social/) - Browser terminal for Hyperliquid perpetuals and Solana tokens whose charts mark where publicly named traders bought and sold.
 - [DEXTools](https://www.dextools.io/) - Real-time DEX charts, pair explorer and token data.
 - [DEX Screener](https://dexscreener.com/) - Real-time DEX charts and a token screener across many chains.
 - [Birdeye](https://birdeye.so/) - On-chain market data terminal and API for Solana and other chains.
