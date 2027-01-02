@@ -190,6 +190,7 @@ Broker and independent platforms for stocks, options, futures and forex.
 - [AI K-Stock Data](https://aikstockdata.com/en) - Korean stock data API and remote MCP server with T+1 settled prices, DART filing receipt times and earnings for KOSPI, KOSDAQ and KONEX stocks.
 - [Feel.cash](https://feel.cash/tokenized-stock-prices) - Compares indicative buy and sell quotes for tokenized stocks by issuer, network and order size.
 - [DataPorium](https://dataporium.tech/) - US stock screeners, financial statements, SEC filings, insider trades, short interest and economic data on a website, over a REST API and through a remote MCP server.
+- [Earnings Call Transcript Scraper (Apify)](https://apify.com/johnvc/earnings-call-transcript-api) - Returns speaker-tagged US earnings call transcripts and parsed SEC 8-K filings for a ticker, over an API or MCP.
 
 ## Coin Listings
 
