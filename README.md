@@ -178,6 +178,7 @@ Broker and independent platforms for stocks, options, futures and forex.
 - [Databento](https://databento.com/) - Real-time and historical market data for equities, futures and options through one API.
 - [Massive](https://massive.com/) - Real-time and historical stock market data over REST and WebSocket, formerly Polygon.io.
 - [Algoseek](https://www.algoseek.com/) - Real-time and historical data for US equities, options and futures.
+- [tickstream](https://tick-stream.xyz/) - Real-time and historical CME futures ticks, Level 2 and market-by-order depth and US options chains over a REST and WebSocket API and an MCP server.
 - [Alpaca Market Data](https://docs.alpaca.markets/us/docs/about-market-data-api) - Stock and crypto market data API from the Alpaca broker.
 - [Equibles](https://equibles.com/) - Stock prices, option chains, financial statements, SEC filings and institutional ownership over a REST API and an MCP server.
 - [Tardis.dev](https://tardis.dev/) - Tick-level historical crypto data with order book updates, trades, funding, liquidations and options chains.
